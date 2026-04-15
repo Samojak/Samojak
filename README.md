@@ -1,20 +1,20 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,50:1e293b,100:334155&text=Samuel%20Jakabovi%C4%8D&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Backend%20Systems%20%7C%20Practical%20AI%2FML&descAlignY=58&descSize=18" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,50:1e293b,100:334155&text=Samuel%20Jakabovi%C4%8D&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20Development%20%7C%20Systems%20Design%20%7C%20Practical%20AI%2FML&descAlignY=58&descSize=18" />
 
-## Building software that feels clean, capable, and worth using
+## Building software that is structured, reliable, and made with intention
 
 <p>
-  I am a Software Technology Engineering student in Denmark focused on
-  <b>full stack development</b>, <b>backend systems</b>, and <b>practical AI/ML</b>.
+  I am a Software Technology Engineering student in Denmark with a strong interest in
+  <b>backend development</b>, <b>system design</b>, and <b>practical AI/ML</b>.
 </p>
 
 <p>
-  I enjoy turning ideas into real applications with strong logic underneath and a polished experience on top.
-  The work I enjoy most sits where <b>architecture</b>, <b>problem solving</b>, and <b>product feel</b> come together.
+  I enjoy building the parts of software that give everything else structure:
+  APIs, application logic, databases, architecture, and systems that need to work cleanly and reliably.
 </p>
 
-<img src="https://skillicons.dev/icons?i=cs,java,python,dotnet,docker,sqlite,git,github,vscode,pycharm" />
+<img src="https://skillicons.dev/icons?i=cs,java,python,dotnet,docker,sqlite,git,github,pycharm" />
 
 </div>
 
@@ -27,15 +27,15 @@ name: Samuel Jakabovič
 role: Software Technology Engineering student
 location: Denmark
 focus:
-  - Full stack application development
-  - Backend architecture and APIs
+  - Backend development
+  - APIs and application logic
   - Databases and system design
   - Practical AI/ML
 mindset:
   - Build with intention
   - Keep structure clean
-  - Make it polished
   - Solve real problems
+  - Value reliability over noise
 ```
 
 ## What I like building
